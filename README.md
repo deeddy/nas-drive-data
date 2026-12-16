@@ -4,29 +4,32 @@
 
 **Cite:** NASdisks (2026), *NAS Drive Dataset*, Zenodo. doi:[10.5281/zenodo.21225049](https://doi.org/10.5281/zenodo.21225049)
 
-An original dataset of NAS and enterprise hard drives: full specs, **CMR vs SMR classification**, and **annualized failure rates** derived from Backblaze Drive Stats. 273 drives.
+An original dataset of 273 NAS and enterprise drives (hard drives and SSDs). It contains full specs, a **CMR vs SMR classification**, and **annualized failure rates** that we calculate from Backblaze Drive Stats.
 
-The core of this dataset - the CMR/SMR classification and drive specs - is our own original research, compiled from manufacturer datasheets and model-number analysis. Manufacturers do not publish a unified CMR/SMR list; we built one. The failure-rate column enriches it with rates derived from Backblaze's raw Drive Stats data (our computation, their underlying counts).
+The CMR/SMR classification and the drive specs are the core of this dataset. They are our own original research. We collected them from manufacturer datasheets, and we decoded the model numbers. Manufacturers do not publish one shared CMR/SMR list. We built one. The failure-rate column adds rates that we calculate from the raw Backblaze Drive Stats data. The calculation is ours, and the underlying counts are from Backblaze.
 
-Maintained at [nasdisks.com](https://www.nasdisks.com/), where the same data powers a NAS drive comparison across seven Amazon regions.
+We maintain the dataset at [nasdisks.com](https://www.nasdisks.com/). The site uses the same data to compare NAS drives across seven Amazon regions.
 
-> **These files are a dated snapshot and may be out of date.** The current, always-up-to-date dataset lives at **[nasdisks.com/data/](https://www.nasdisks.com/data/)** - download the latest there, or call the CORS-enabled endpoints below. Each file in `data/` carries its export date in the filename so you always know how old your copy is.
+> **These files are a dated snapshot and may be out of date.** The current dataset is always up to date at **[nasdisks.com/data/](https://www.nasdisks.com/data/)**. Download the latest version there, or call the CORS-enabled endpoints below. The filename of each file in `data/` contains its export date. Thus you always know the age of your copy.
 
 ## What's inside
 
-**Price trends:** [`price-trends/`](price-trends/) - two charts of the NAS drive market over time: the monthly median \$/TB (consumer vs enterprise, the storage price crunch), and how often each drive goes on sale and how deep. Computed data plus the charts.
+**Price trends:** The [`price-trends/`](price-trends/) folder contains two charts of the NAS drive market over time, and the calculated data for each chart:
+
+- The monthly median \$/TB for consumer and enterprise drives (the storage price crunch).
+- How often each drive is on sale, and the size of the discount.
 
 | File | Rows | What it is |
 |------|------|------------|
-| [`data/drives-2026-09-04.csv`](data/drives-2026-09-04.csv) | 273 | The headline file: one flat row per drive, all specs and failure rate combined. |
-| [`data/drives-2026-09-04.json`](data/drives-2026-09-04.json) | 273 | The same rows as JSON (mirror of the live API). |
-| [`data/cmr-reference-2026-09-04.csv`](data/cmr-reference-2026-09-04.csv) | 273 | Source of truth for specs and CMR/SMR classification (including idle/seek noise and helium fill), with a per-row `confidence` flag. Our original research. |
-| [`data/backblaze-afr-2026-09-04.csv`](data/backblaze-afr-2026-09-04.csv) | 31 | Annualized failure rates over a rolling window through Q2 2026 (full-year 2025 plus the Q1 and Q2 2026 quarters), computed from Backblaze raw Drive Stats. |
-| [`data/series-reliability-2026-09-04.csv`](data/series-reliability-2026-09-04.csv) | - | Manufacturer series specs (warranty, rated workload, MTBF) used as context where Backblaze has no data. |
+| [`data/drives-2026-09-04.csv`](data/drives-2026-09-04.csv) | 273 | The main file. It has one flat row for each drive, with all specs and the failure rate. |
+| [`data/drives-2026-09-04.json`](data/drives-2026-09-04.json) | 273 | The same rows as JSON (a mirror of the live API). |
+| [`data/cmr-reference-2026-09-04.csv`](data/cmr-reference-2026-09-04.csv) | 273 | The source of truth for specs and the CMR/SMR classification, including idle/seek noise and helium fill. Each row has a `confidence` flag. Our original research. |
+| [`data/backblaze-afr-2026-09-04.csv`](data/backblaze-afr-2026-09-04.csv) | 31 | Annualized failure rates for a rolling window to the end of Q2 2026 (all of 2025, plus Q1 and Q2 2026). We calculate them from the raw Backblaze Drive Stats data. |
+| [`data/series-reliability-2026-09-04.csv`](data/series-reliability-2026-09-04.csv) | - | Manufacturer specs for each series (warranty, rated workload, MTBF). We use them as context where Backblaze has no data. |
 
 ## Quick start
 
-The files in `data/` are ready to use as-is. If you'd rather hit a live endpoint (CORS-enabled, cached, no key, no rate limit):
+You can use the files in `data/` as they are. You can also get the data from a live endpoint. The endpoints are CORS-enabled and cached. They need no key and have no rate limit.
 
 ```bash
 # JSON: { source, license, attribution, count, drives: [...] }
@@ -40,30 +43,31 @@ curl -s https://www.nasdisks.com/data/drives.csv
 
 | Column | Meaning |
 |--------|---------|
-| `model` | Manufacturer model number (e.g. `WD80EFPX`). |
-| `brand` | WD, Seagate, Toshiba, HGST. |
-| `line` | Product line (Red Plus, IronWolf Pro, N300, Exos, Ultrastar, etc.). |
-| `capacity_tb` | Capacity in TB. |
-| `rpm` | Rotational speed. |
-| `cache_mb` | DRAM cache in MB. |
-| `interface` | SATA or SAS. |
-| `form_factor` | 3.5 or 2.5. |
-| `recording_tech` | `cmr` or `smr` - the field that matters most for RAID/NAS use. |
-| `acoustic_idle_db` / `acoustic_seek_db` | Idle / seek noise as A-weighted sound power (dB), from manufacturer datasheets. Null where the maker doesn't publish it. |
-| `is_helium` | Whether the drive is helium-sealed (`true`/`false`); null if unconfirmed. |
-| `drive_class` | NAS, NAS-Pro, Enterprise, Surveillance, Desktop, etc. |
+| `model` | The manufacturer model number, for example `WD80EFPX`. |
+| `brand` | The brand, for example WD, Seagate, Toshiba, or Samsung. |
+| `line` | The product line, for example Red Plus, IronWolf Pro, N300, Exos, or Ultrastar. |
+| `capacity_tb` | The capacity in TB. |
+| `rpm` | The rotational speed. |
+| `cache_mb` | The DRAM cache in MB. |
+| `interface` | SATA, SAS, or NVMe. |
+| `form_factor` | 3.5, 2.5, M.2, U.2, or U.3. |
+| `recording_tech` | `cmr` or `smr`. Empty for SSDs. This is the most important field for RAID/NAS use. |
+| `acoustic_idle_db` / `acoustic_seek_db` | The idle and seek noise as A-weighted sound power (dB), from manufacturer datasheets. Null if the manufacturer does not publish it. |
+| `is_helium` | Whether the drive is helium-sealed: `true`/`false` in JSON, `1`/`0` in the CSV. Null if this is not known for certain. |
+| `drive_class` | NAS, NAS-Pro, Enterprise, Surveillance, or Desktop. |
 | `in_production` | Whether the drive is currently sold new. |
-| `also_sold_as` | Equivalent SKUs merged into this drive - format/firmware/secure-erase/OEM variants of the same physical drive. `;`-separated in the CSV, an array in JSON; empty when none. |
-| `afr_pct` | Annualized failure rate over a rolling window through Q2 2026 (2025 + the Q1 and Q2 2026 quarters), derived from Backblaze Drive Stats (null where Backblaze doesn't track the model). |
+| `also_sold_as` | Equivalent SKUs that we merged into this drive. They are format, firmware, secure-erase, or OEM variants of the same physical drive. In the CSV, a `;` separates the values. In JSON, the field is an array. Empty if there are none. |
+| `afr_pct` | The annualized failure rate for a rolling window to the end of Q2 2026 (2025, plus Q1 and Q2 2026). We calculate it from Backblaze Drive Stats. Null if Backblaze does not track the model. |
 | `reliability_drive_count` / `reliability_drive_days` / `reliability_failures` | The raw Backblaze figures behind `afr_pct`. |
-| `reliability_source` | Provenance of the failure rate. |
+| `reliability_source` | The source of the failure rate. |
 
 ## Methodology
 
-- **CMR vs SMR** is our original classification, built from manufacturer datasheets and model-number decoding. Manufacturers ship SMR drives into NAS lines without labelling them as such; this dataset exists because there was no single authoritative per-model reference. The `confidence` column in `cmr-reference-2026-09-04.csv` flags certainty per row.
-- **Noise and helium** are read from manufacturer datasheets (idle/seek A-weighted sound power; helium-seal designation). Our compilation; licensed CC BY 4.0 alongside the other specs.
-- **Failure rates** are computed from Backblaze's raw quarterly Drive Stats: we aggregate drive-days and failure counts into a single annualized rate over a rolling window through Q2 2026 (full-year 2025 plus the Q1 and Q2 2026 quarters), which keeps per-model samples large, and validate against Backblaze's published fleet figures (~1.41% over that window). The computation and methodology are ours; the underlying counts are Backblaze's (see licence section). Models Backblaze doesn't track are left null rather than guessed.
-- **`series-reliability-2026-09-04.csv`** gives manufacturer-rated context (warranty, workload TB/year, MTBF) for lines Backblaze doesn't run.
+- **CMR vs SMR** is our original classification. We built it from manufacturer datasheets and by decoding model numbers. Manufacturers put SMR drives into NAS lines and do not label them as SMR. This dataset exists because there was no single authoritative reference for each model. The `confidence` column in `cmr-reference-2026-09-04.csv` shows the certainty for each row.
+- **Noise and helium** data come from manufacturer datasheets (idle/seek A-weighted sound power, and the helium-seal designation). The compilation is ours. We license it under CC BY 4.0, together with the other specs.
+- **Failure rates** come from the raw quarterly Backblaze Drive Stats data. We combine the drive-days and the failure counts into one annualized rate. The rate covers a rolling window to the end of Q2 2026 (all of 2025, plus Q1 and Q2 2026). This window keeps the sample for each model large. We validate the result against the fleet figures that Backblaze publishes (~1.41% for that window). If Backblaze does not track a model, we leave its rate null and do not guess.
+- The failure-rate calculation and method are ours. The underlying counts are from Backblaze (see the licence section).
+- **`series-reliability-2026-09-04.csv`** gives manufacturer-rated context (warranty, workload TB/year, MTBF) for the lines that Backblaze does not run.
 
 ## Licence & attribution
 
@@ -91,12 +95,12 @@ The fields `afr_pct`, `reliability_drive_count`, `reliability_drive_days`, `reli
 
 ## Updates
 
-This repo is a point-in-time snapshot; the date in each filename is its export date. For current data use [nasdisks.com/data/](https://www.nasdisks.com/data/) or the endpoints above.
+This repo is a snapshot from one point in time. The date in each filename is its export date. For current data, use [nasdisks.com/data/](https://www.nasdisks.com/data/) or the endpoints above.
 
 ## Changelog
 
-- **2026-09-04 - v1.0.4** - Refreshed Backblaze failure rates to a rolling window through Q2 2026 (full-year 2025 plus the Q1 and Q2 2026 quarters, ~1.41% fleet), computed from Backblaze's raw Q2 2026 Drive Stats; 273 drives (167 HDD + 106 SSD), 25 with a failure rate. Added recent PCIe 5.0 and NAS-cache SSDs (Crucial P510, Corsair MP700 Elite, Synology SNV3410/SNV3510); sub-TB drive capacities are now reported correctly (were 0). NAS enclosures are no longer included.
-- **2026-07-16 - v1.0.3** - Refreshed Backblaze failure rates to a rolling window through Q1 2026 (full-year 2025 plus the Q1 2026 quarter, ~1.34% fleet); 208 drives, 25 with a failure rate.
-- **2026-06-26 - v1.0.2** - Refreshed to the current live catalog (149 drives); minor catalog reconciliation since v1.0.1.
-- **2026-06-21 - v1.0.1** - Added per-drive noise (idle/seek A-weighted sound power, dB) and helium fields. Corrected WD40EZAX / WD60EZAX to CMR (newer EZAX is CMR; only older EZAZ is SMR).
+- **2026-09-04 - v1.0.4** - Refreshed the Backblaze failure rates. They now cover a rolling window to the end of Q2 2026 (all of 2025, plus Q1 and Q2 2026, ~1.41% fleet). We calculated them from the raw Backblaze Q2 2026 Drive Stats. 273 drives (167 HDD + 106 SSD), 25 with a failure rate. Added recent PCIe 5.0 and NAS-cache SSDs (Crucial P510, Corsair MP700 Elite, Synology SNV3410/SNV3510). Sub-TB drive capacities are now correct (they were 0). The dataset no longer includes NAS enclosures.
+- **2026-07-16 - v1.0.3** - Refreshed the Backblaze failure rates to a rolling window to the end of Q1 2026 (all of 2025, plus Q1 2026, ~1.34% fleet). 208 drives, 25 with a failure rate.
+- **2026-06-26 - v1.0.2** - Refreshed to the current live catalog (149 drives). Minor catalog reconciliation since v1.0.1.
+- **2026-06-21 - v1.0.1** - Added per-drive noise (idle/seek A-weighted sound power, dB) and helium fields. Corrected WD40EZAX / WD60EZAX to CMR. The newer EZAX is CMR. Only the older EZAZ is SMR.
 - **2026-06-16 - v1.0.0** - Initial public dataset: full specs, CMR/SMR classification, full-year 2025 Backblaze annualized failure rates.
