@@ -1,23 +1,23 @@
 model,brand,line,capacity_tb,rpm,cache_mb,interface,form_factor,rec_tech,class,in_production,confidence,notes,acoustic_idle_db,acoustic_seek_db,helium,erc_tler,media_type,nand_type,tbw_tb,dwpd,has_dram,has_plp,sustained_write_mbps
 WD20EFPX,WD,Red Plus,2,5400,128,SATA,3.5,CMR,NAS,yes,high,,24,28,0,yes
 WD30EFZX,WD,Red Plus,3,5400,128,SATA,3.5,CMR,NAS,yes,medium,older EFZX naming,24,28,0,yes
-WD40EFPX,WD,Red Plus,4,5400,256,SATA,3.5,CMR,NAS,yes,high,,24,28,0,yes
-WD60EFPX,WD,Red Plus,6,5400,256,SATA,3.5,CMR,NAS,yes,high,,24,28,0,yes
+WD40EFPX,WD,Red Plus,4,5400,256,SATA,3.5,CMR,NAS,yes,high,,23,27,0,yes
+WD60EFPX,WD,Red Plus,6,5400,256,SATA,3.5,CMR,NAS,yes,high,,23,27,0,yes
 WD80EFPX,WD,Red Plus,8,5640,256,SATA,3.5,CMR,NAS,yes,high,,24,28,0,yes
-WD80EFZZ,WD,Red Plus,8,5640,256,SATA,3.5,CMR,NAS,yes,medium,alt 8TB SKU,24,28,0,yes
-WD101EFBX,WD,Red Plus,10,7200,256,SATA,3.5,CMR,NAS,yes,high,,24,28,1,yes
-WD120EFBX,WD,Red Plus,12,7200,256,SATA,3.5,CMR,NAS,yes,high,,24,28,1,yes
+WD80EFZZ,WD,Red Plus,8,5640,128,SATA,3.5,CMR,NAS,yes,high,alt 8TB SKU; 128MB cache per WD Red Plus datasheet,24,28,0,yes
+WD101EFBX,WD,Red Plus,10,7200,256,SATA,3.5,CMR,NAS,yes,high,air per WD datasheet,24,28,0,yes
+WD120EFBX,WD,Red Plus,12,7200,256,SATA,3.5,CMR,NAS,yes,high,,20,29,1,yes
 WD140EFGX,WD,Red Plus,14,7200,512,SATA,3.5,CMR,NAS,yes,high,,24,28,1,yes
 WD2002FFSX,WD,Red Pro,2,7200,64,SATA,3.5,CMR,NAS-Pro,yes,high,,20,36,0,yes
-WD4005FFBX,WD,Red Pro,4,7200,256,SATA,3.5,CMR,NAS-Pro,yes,medium,,20,36,0,yes
-WD6005FFBX,WD,Red Pro,6,7200,256,SATA,3.5,CMR,NAS-Pro,yes,medium,,20,36,0,yes
+WD4005FFBX,WD,Red Pro,4,7200,256,SATA,3.5,CMR,NAS-Pro,yes,medium,,29,36,0,yes
+WD6005FFBX,WD,Red Pro,6,7200,256,SATA,3.5,CMR,NAS-Pro,yes,medium,,29,36,0,yes
 WD8005FFBX,WD,Red Pro,8,7200,256,SATA,3.5,CMR,NAS-Pro,yes,medium,,20,36,0,yes
-WD102KFBX,WD,Red Pro,10,7200,256,SATA,3.5,CMR,NAS-Pro,yes,high,,20,36,1,yes
+WD102KFBX,WD,Red Pro,10,7200,256,SATA,3.5,CMR,NAS-Pro,no,high,air per WD datasheet; superseded by WD103KFBX (Amazon listing B0DF9C92SW is WD103KFBX),34,38,0,yes
 WD121KFBX,WD,Red Pro,12,7200,256,SATA,3.5,CMR,NAS-Pro,yes,high,,20,36,1,yes
 WD142KFGX,WD,Red Pro,14,7200,512,SATA,3.5,CMR,NAS-Pro,yes,high,,20,36,1,yes
 WD161KFGX,WD,Red Pro,16,7200,512,SATA,3.5,CMR,NAS-Pro,yes,high,,20,36,1,yes
 WD181KFGX,WD,Red Pro,18,7200,512,SATA,3.5,CMR,NAS-Pro,yes,high,,20,36,1,yes
-WD201KFGX,WD,Red Pro,20,7200,512,SATA,3.5,CMR,NAS-Pro,yes,high,,20,36,1,yes
+WD201KFGX,WD,Red Pro,20,7200,512,SATA,3.5,CMR,NAS-Pro,yes,high,,20,32,1,yes
 WD221KFGX,WD,Red Pro,22,7200,512,SATA,3.5,CMR,NAS-Pro,yes,high,,20,36,1,yes
 WD241KFGX,WD,Red Pro,24,7200,512,SATA,3.5,CMR,NAS-Pro,yes,high,24TB Red Pro; WD241KFGX supersedes WD240KFGX (identical CMR spec),25,32,1,yes
 WD1005FBYZ,WD,Gold,1,7200,128,SATA,3.5,CMR,Enterprise,yes,medium,,20,32,0,yes
@@ -43,10 +43,10 @@ WUH721816ALE6Lx,WD,Ultrastar DC HC550,16,7200,512,SATA,3.5,CMR,Enterprise,yes,hi
 WUH721818ALE6L4,WD,Ultrastar DC HC550,18,7200,512,SATA,3.5,CMR,Enterprise,yes,high,,20,36,1,yes
 WUH722020BLE6L4,WD,Ultrastar DC HC560,20,7200,512,SATA,3.5,CMR,Enterprise,yes,medium,,20,36,1,yes
 WUH722222ALE6L4,WD,Ultrastar DC HC570,22,7200,512,SATA,3.5,CMR,Enterprise,yes,medium,,20,36,1,yes
-WUH722424ALE6L4,WD,Ultrastar DC HC580,24,7200,512,SATA,3.5,CMR,Enterprise,yes,medium,,20,36,1,yes
+WUH722424ALE6L4,WD,Ultrastar DC HC580,24,7200,512,SATA,3.5,CMR,Enterprise,yes,medium,,20,32,1,yes
 WUH721414AL5204,WD,Ultrastar DC HC530,14,7200,512,SAS,3.5,CMR,Enterprise,yes,medium,SAS variant,20,36,1,yes
 WD8001PURP,WD,Purple Pro,8,7200,256,SATA,3.5,CMR,Surveillance,yes,medium,,20,32,0,yes
-WD101PURP,WD,Purple Pro,10,7200,256,SATA,3.5,CMR,Surveillance,yes,medium,,20,32,1,yes
+WD101PURP,WD,Purple Pro,10,7200,256,SATA,3.5,CMR,Surveillance,yes,medium,air per WD datasheet,34,38,0,yes
 WD121PURP,WD,Purple Pro,12,7200,256,SATA,3.5,CMR,Surveillance,yes,medium,,20,32,1,yes
 WD141PURP,WD,Purple Pro,14,7200,512,SATA,3.5,CMR,Surveillance,yes,medium,,20,32,1,yes
 WD181PURP,WD,Purple Pro,18,7200,512,SATA,3.5,CMR,Surveillance,yes,medium,,20,32,1,yes
@@ -83,7 +83,7 @@ ST16000NM001G,Seagate,Exos X16,16,7200,256,SATA,3.5,CMR,Enterprise,yes,high,,29,
 ST18000NM000J,Seagate,Exos X18,18,7200,256,SATA,3.5,CMR,Enterprise,yes,high,,29,33,1,yes
 ST20000NM007D,Seagate,Exos X20,20,7200,256,SATA,3.5,CMR,Enterprise,yes,high,,29,33,1,yes
 ST22000NM001E,Seagate,Exos X22,22,7200,512,SATA,3.5,CMR,Enterprise,yes,medium,,29,33,1,yes
-ST24000NM002H,Seagate,Exos X24,24,7200,512,SATA,3.5,CMR,Enterprise,yes,medium,,30,34,1,yes
+ST24000NM002H,Seagate,Exos X24,24,7200,512,SATA,3.5,CMR,Enterprise,yes,medium,,28,32,1,yes
 ST16000NM002G,Seagate,Exos X16,16,7200,256,SAS,3.5,CMR,Enterprise,yes,medium,SAS variant,29,33,1,yes
 ST18000NM004J,Seagate,Exos X18,18,7200,256,SAS,3.5,CMR,Enterprise,yes,medium,SAS variant,29,33,1,yes
 ST1000VX013,Seagate,SkyHawk,1,5900,64,SATA,3.5,CMR,Surveillance,yes,medium,,26,27,0,
@@ -133,7 +133,7 @@ WD30EFAX,WD,Red,3,5400,256,SATA,3.5,SMR,NAS,yes,low,superseded SMR blacklist,23,
 WD40EFAX,WD,Red,4,5400,256,SATA,3.5,SMR,NAS,yes,low,superseded SMR blacklist,23,29,0,yes
 WD60EFAX,WD,Red,6,5400,256,SATA,3.5,SMR,NAS,yes,low,superseded SMR blacklist,23,29,0,yes
 WD80EFAX,WD,Red,8,5640,256,SATA,3.5,CMR,NAS,no,medium,pre-Plus CMR WD Red 8TB; same hardware later sold as WD80EFPX Red Plus; discontinued,24,28,0,yes
-WD100EFGX,WD,Red,10,7200,256,SATA,3.5,CMR,NAS,no,medium,pre-Plus CMR WD Red 10TB; same hardware later sold as WD101EFBX Red Plus; discontinued,24,28,1,yes
+WD100EFGX,WD,Red Plus,10,7200,512,SATA,3.5,CMR,NAS,yes,high,current Red Plus 10TB (air; 512MB cache; 260MB/s) per WD Red Plus datasheet Mar 2025,34,39,0,yes
 ST2000DM008,Seagate,BarraCuda,2,7200,256,SATA,3.5,SMR,Desktop,yes,high,SMR blacklist,22,24,0,no
 ST3000DM007,Seagate,BarraCuda,3,5400,256,SATA,3.5,SMR,Desktop,yes,medium,SMR blacklist,22,24,0,no
 ST4000DM004,Seagate,BarraCuda,4,5400,256,SATA,3.5,SMR,Desktop,yes,high,SMR blacklist,22,24,0,no
@@ -143,10 +143,10 @@ HDWD240,Toshiba,P300,4,5400,128,SATA,3.5,SMR,Desktop,yes,medium,SMR blacklist,22
 HDWD260,Toshiba,P300,6,5400,128,SATA,3.5,SMR,Desktop,yes,medium,SMR blacklist,22,,0,no
 DT02ABA400,Toshiba,DT02,4,5400,128,SATA,3.5,SMR,Desktop,yes,medium,SMR blacklist,,,0,no
 DT02ABA600,Toshiba,DT02,6,5400,128,SATA,3.5,SMR,Desktop,yes,medium,SMR blacklist,,,0,no
-WUH722626ALE6L4,WD,Ultrastar DC HC590,26,7200,512,SATA,3.5,CMR,Enterprise,yes,high,Backblaze AFR,20,36,1,yes
+WUH722626ALE6L4,WD,Ultrastar DC HC590,26,7200,512,SATA,3.5,CMR,Enterprise,yes,high,Backblaze AFR,25,32,1,yes
 ST28000NM000C,Seagate,Exos M,28,7200,512,SATA,3.5,CMR,Enterprise,yes,medium,HAMR (Mozaic) CMR 512e,,,1,yes
 ST30000NM004K,Seagate,Exos M,30,7200,512,SATA,3.5,CMR,Enterprise,yes,medium,HAMR (Mozaic) CMR 512e,,,1,yes
-MG11ACA24TE,Toshiba,MG11,24,7200,512,SATA,3.5,CMR,Enterprise,yes,high,Backblaze AFR,20,,1,yes
+MG11ACA24TE,Toshiba,MG11,24,7200,1024,SATA,3.5,CMR,Enterprise,yes,high,Backblaze AFR,20,,1,yes
 HDWG82EXZSTB,Toshiba,N300 Pro,24,7200,1024,SATA,3.5,CMR,NAS-Pro,yes,medium,,,,1,yes
 MG09ACA16TE,Toshiba,MG09,16,7200,512,SATA,3.5,CMR,Enterprise,yes,high,Backblaze AFR,20,,1,yes
 ST12000NM000J,Seagate,Exos X18,12,7200,256,SATA,3.5,CMR,Enterprise,no,high,Backblaze AFR,,,1,yes
@@ -164,7 +164,7 @@ ST12000NM002G,Seagate,Exos X16,12,7200,256,SAS,3.5,CMR,Enterprise,yes,medium,SAS
 ST14000NM002G,Seagate,Exos X16,14,7200,256,SAS,3.5,CMR,Enterprise,yes,medium,SAS variant of ST14000NM001G,29,33,1,yes
 ST20000NM002D,Seagate,Exos X20,20,7200,256,SAS,3.5,CMR,Enterprise,yes,medium,SAS variant of ST20000NM007D,29,33,1,yes
 ST22000NM000E,Seagate,Exos X22,22,7200,512,SAS,3.5,CMR,Enterprise,yes,medium,SAS variant of ST22000NM001E,29,33,1,yes
-ST24000NM007H,Seagate,Exos X24,24,7200,512,SAS,3.5,CMR,Enterprise,yes,medium,SAS variant of ST24000NM002H,30,34,1,yes
+ST24000NM007H,Seagate,Exos X24,24,7200,512,SAS,3.5,CMR,Enterprise,yes,medium,SAS variant of ST24000NM002H,28,30,1,yes
 WUH721816AL5204,WD,Ultrastar DC HC550,16,7200,512,SAS,3.5,CMR,Enterprise,yes,medium,SAS variant of WUH721816ALE6Lx,20,36,1,yes
 WUH721818AL5204,WD,Ultrastar DC HC550,18,7200,512,SAS,3.5,CMR,Enterprise,yes,medium,SAS variant of WUH721818ALE6L4,20,36,1,yes
 WUH722020BL5204,WD,Ultrastar DC HC560,20,7200,512,SAS,3.5,CMR,Enterprise,yes,medium,SAS variant of WUH722020BLE6L4,20,36,1,yes
@@ -173,7 +173,7 @@ WUH722424AL5201,WD,Ultrastar DC HC580,24,7200,512,SAS,3.5,CMR,Enterprise,yes,med
 MG08SCA16TE,Toshiba,MG08,16,7200,512,SAS,3.5,CMR,Enterprise,yes,medium,SAS variant of MG08ACA16Tx,20,,1,yes
 MG09SCA16TE,Toshiba,MG09,16,7200,512,SAS,3.5,CMR,Enterprise,yes,medium,SAS variant of MG09ACA16TE,20,,1,yes
 MG10SCA20TE,Toshiba,MG10,20,7200,512,SAS,3.5,CMR,Enterprise,yes,medium,SAS variant of MG10ACA20TE,20,,1,yes
-MG11SCA24TE,Toshiba,MG11,24,7200,512,SAS,3.5,CMR,Enterprise,yes,medium,SAS variant of MG11ACA24TE,20,,1,yes
+MG11SCA24TE,Toshiba,MG11,24,7200,1024,SAS,3.5,CMR,Enterprise,yes,medium,SAS variant of MG11ACA24TE,20,,1,yes
 WUH722626AL5204,WD,Ultrastar DC HC590,26,7200,512,SAS,3.5,CMR,Enterprise,yes,medium,SAS variant of WUH722626ALE6L4,20,36,1,yes
 WUH722422AL5201,WD,Ultrastar DC HC580,22,7200,512,SAS,3.5,CMR,Enterprise,yes,medium,SAS 12Gb/s HC580 22TB,20,36,1,yes
 MG10SFA22TE,Toshiba,MG10,22,7200,512,SAS,3.5,CMR,Enterprise,yes,medium,SAS variant of MG10AFA22TE,20,,1,yes
@@ -297,3 +297,84 @@ WDS100T1X0M,WD,Black SN8100,1,,,NVMe,M.2,,Desktop,yes,high,,,,,,ssd,TLC,600,,yes
 WDS200T1X0M,WD,Black SN8100,2,,,NVMe,M.2,,Desktop,yes,high,,,,,,ssd,TLC,1200,,yes,no,
 WDS400T1X0M,WD,Black SN8100,4,,,NVMe,M.2,,Desktop,yes,high,,,,,,ssd,TLC,2400,,yes,no,
 WDS800T1X0M,WD,Black SN8100,8,,,NVMe,M.2,,Desktop,yes,high,,,,,,ssd,TLC,4800,,yes,no,
+WD120EFGX,WD,Red Plus,12,7200,512,SATA,3.5,CMR,NAS,yes,high,newer revision of WD120EFBX (air not helium; 512MB cache; 260MB/s); WD says it may report 5400 RPM in drive ID but spins at 7200,34,39,0,yes
+WD40EFZZ,WD,Red Plus,4,5400,128,SATA,3.5,CMR,NAS,yes,medium,128MB-cache 4TB Red Plus SKU sold alongside WD40EFPX (256MB); specs from WD product page; acoustics not published; air inferred from 570 g weight,,,0,yes
+WD4006FFBX,WD,Red Pro,4,7200,256,SATA,3.5,CMR,NAS-Pro,yes,medium,replaces WD4005FFBX in the current WD Red Pro lineup; 217MB/s per WD page (WD4005FFBX is 267MB/s); acoustics not published; air inferred from 715 g weight,,,0,yes
+WD6006FFBX,WD,Red Pro,6,7200,256,SATA,3.5,CMR,NAS-Pro,yes,medium,replaces WD6005FFBX in the current WD Red Pro lineup; 238MB/s per WD page (WD6005FFBX is 267MB/s); acoustics not published; air inferred from 715 g weight,,,0,yes
+WD103KFBX,WD,Red Pro,10,7200,512,SATA,3.5,CMR,NAS-Pro,yes,high,newer revision of WD102KFBX (512MB cache; 267MB/s; air),34,39,0,yes
+WD202KFGX,WD,Red Pro,20,7200,512,SATA,3.5,CMR,NAS-Pro,yes,high,newer revision of WD201KFGX (285MB/s vs 268MB/s),20,32,1,yes
+WD122KRYZ,WD,Gold,12,7200,512,SATA,3.5,CMR,Enterprise,yes,high,air-filled 12TB Gold sold alongside helium WD121KRYZ (512MB cache; 267MB/s),34,39,0,yes
+WD8002PURP,WD,Purple Pro,8,7200,256,SATA,3.5,CMR,Surveillance,yes,medium,newer revision of WD8001PURP; dropped from WD Dec 2026 datasheet but still the 8TB Purple Pro sold on Amazon (B0D1V1J2H6),29,36,0,yes
+WD8003PURP,WD,Purple Pro,8,7200,256,SATA,3.5,CMR,Surveillance,yes,medium,newer revision of WD8002PURP; WD Dec 2026 datasheet says 256MB cache but WD product page says 512MB,29,36,0,yes
+WD102PURP,WD,Purple Pro,10,7200,512,SATA,3.5,CMR,Surveillance,yes,high,newer revision of WD101PURP (512MB cache; air),34,39,0,yes
+WD122PURP,WD,Purple Pro,12,7200,512,SATA,3.5,CMR,Surveillance,yes,high,newer revision of WD121PURP (512MB cache; air),34,39,0,yes
+ST10000VE001,Seagate,SkyHawk AI,10,7200,256,SATA,3.5,CMR,Surveillance,yes,high,current SkyHawk AI 10TB (air),28,32,0,yes
+ST16000VE004,Seagate,SkyHawk AI,16,7200,512,SATA,3.5,CMR,Surveillance,yes,high,512MB revision of ST16000VE002 (285MB/s),28,32,1,yes
+ST10000NM017B,Seagate,Exos 7E10,10,7200,256,SATA,3.5,CMR,Enterprise,yes,medium,standard (non-SED) SATA 512e/4Kn model; ST10000NM019B is the SED variant; air inferred from 720 g weight,28,32,0,yes
+HAT3300-12T,Synology,Plus Series,12,7200,256,SATA,3.5,CMR,NAS,no,high,original 2023 Plus Series 12TB (240MB/s); superseded by HAT3310-12T,,,1,yes
+HAT5310-20T,Synology,Enterprise Series,20,7200,512,SATA,3.5,CMR,Enterprise,yes,medium,Synology Enterprise Series CMR; superseded by HAT5320-20T in the 2026 datasheet but still sold new on Amazon (B0D37Q3G4W),,,1,yes
+WD30EFPX,WD,Red Plus,3,5400,256,SATA,3.5,CMR,NAS,yes,medium,3TB Red Plus on WD product page (5400 RPM; 256MB; 180MB/s); not in Sep 2025 Red Plus datasheet; acoustics not published; air (no helium Red Plus below 12TB),,,0,yes
+WD60EFZX,WD,Red Plus,6,5640,128,SATA,3.5,CMR,NAS,yes,high,alt 6TB SKU sold alongside WD60EFPX (5640 RPM; 128MB; 185MB/s; air) per WD Red Plus datasheet Sep 2025,25,30,0,yes
+WD260KFGX,WD,Red Pro,26,7200,512,SATA,3.5,CMR,NAS-Pro,yes,high,26TB Red Pro with OptiNAND (287MB/s) per WD Red Pro datasheet,25,32,1,yes
+WD122KFBX,WD,Red Pro,12,7200,512,SATA,3.5,CMR,NAS-Pro,yes,high,air-filled 12TB Red Pro sold alongside helium WD121KFBX (512MB; 267MB/s),34,39,0,yes
+WD8006FFBX,WD,Red Pro,8,7200,256,SATA,3.5,CMR,NAS-Pro,yes,medium,newer 8TB Red Pro SKU; not in WD Red Pro datasheet; 7200 RPM 256MB 235MB/s per WD product page; acoustics not published; air inferred from 715 g weight,,,0,yes
+WD142PURP,WD,Purple Pro,14,7200,512,SATA,3.5,CMR,Surveillance,yes,medium,WD Dec 2026 Purple Pro datasheet says Air but lists 0.69 kg weight and 20/36 dBA (same as helium WD142KFGX); helium assumed; 265MB/s,20,36,1,yes
+WD241PURP,WD,Purple Pro,24,7200,512,SATA,3.5,CMR,Surveillance,yes,high,24TB Purple Pro (287MB/s) per WD Dec 2026 datasheet,25,32,1,yes
+WD260PURP,WD,Purple Pro,26,7200,512,SATA,3.5,CMR,Surveillance,yes,high,26TB Purple Pro (287MB/s) per WD Dec 2026 datasheet,25,32,1,yes
+WD11PURZ,WD,Purple,1,5400,64,SATA,3.5,CMR,Surveillance,yes,medium,CMR per WD Purple datasheet Nov 2025 (180MB/s; up to 8 bays); RPM not on datasheet (5400 RPM class),21,26,0,yes
+WD22PURZ,WD,Purple,2,5400,256,SATA,3.5,CMR,Surveillance,yes,medium,CMR per WD Purple datasheet Nov 2025 (256MB; 175MB/s; up to 8 bays); RPM not on datasheet (5400 RPM class),21,26,0,yes
+WD23PURZ,WD,Purple,2,5400,64,SATA,3.5,CMR,Surveillance,yes,medium,CMR per WD Purple datasheet Nov 2025 (64MB; 180MB/s; up to 8 bays); RPM not on datasheet (5400 RPM class),21,26,0,yes
+WD33PURZ,WD,Purple,3,5400,256,SATA,3.5,CMR,Surveillance,yes,medium,CMR per WD Purple datasheet Nov 2025 (256MB; 180MB/s); RPM not on datasheet (5400 RPM class),23,27,0,yes
+WD34PURZ,WD,Purple,3,5400,128,SATA,3.5,CMR,Surveillance,yes,medium,CMR per WD Purple datasheet Nov 2025 (128MB; 180MB/s); RPM not on datasheet (5400 RPM class),24,27,0,yes
+WD43PURZ,WD,Purple,4,5400,256,SATA,3.5,CMR,Surveillance,yes,medium,CMR per WD Purple datasheet Nov 2025 (256MB; 180MB/s); RPM not on datasheet (5400 RPM class),23,27,0,yes
+WD44PURZ,WD,Purple,4,5400,128,SATA,3.5,CMR,Surveillance,yes,medium,CMR per WD Purple datasheet Nov 2025 (128MB; 180MB/s); RPM not on datasheet (5400 RPM class),24,27,0,yes
+WD64PURZ,WD,Purple,6,5400,256,SATA,3.5,CMR,Surveillance,yes,high,CMR per WD Purple datasheet Nov 2025 (256MB; 180MB/s); 5400 RPM per WD product page,23,27,0,yes
+WD85PURZ,WD,Purple,8,5640,256,SATA,3.5,CMR,Surveillance,yes,high,CMR per WD Purple datasheet Nov 2025 (256MB; 215MB/s; air 0.72 kg); 5640 RPM per WD product page,24,28,0,yes
+WD203KRYZ,WD,Gold,20,7200,512,SATA,3.5,CMR,Enterprise,yes,high,20TB Gold without OptiNAND sold alongside WD202KRYZ (285MB/s) per WD Gold product brief,20,32,1,yes
+WD103KRYZ,WD,Gold,10,7200,512,SATA,3.5,CMR,Enterprise,yes,high,air-filled 10TB Gold with 512MB cache (267MB/s); newer revision of WD102KRYZ,34,39,0,yes
+WD8005FRYZ,WD,Gold,8,7200,256,SATA,3.5,CMR,Enterprise,yes,high,newer revision of WD8004FRYZ (267MB/s; air),29,36,0,yes
+WUH722624ALE6L4,WD,Ultrastar DC HC590,24,7200,512,SATA,3.5,CMR,Enterprise,yes,high,24TB HC590 (11-disk ePMR); 2.5/3.2 bels idle/operating per WD HC590 datasheet,25,32,1,yes
+WUH722422ALE6L4,WD,Ultrastar DC HC580,22,7200,512,SATA,3.5,CMR,Enterprise,yes,high,22TB HC580 SATA (OptiNAND EAMR); 2.0/3.2 bels idle/operating per WD HC580 datasheet,20,32,1,yes
+WUS721010AL5204,WD,Ultrastar DC HC330,10,7200,256,SAS,3.5,CMR,Enterprise,yes,high,SAS 12Gb/s variant of WUS721010ALE6L4 (air); 3.4/3.8 bels idle/operating per WD HC300 series datasheet,34,38,0,yes
+ST32000NT000,Seagate,IronWolf Pro,32,7200,512,SATA,3.5,CMR,NAS-Pro,yes,high,32TB IronWolf Pro (helium; All-CMR) per Seagate datasheet DS2129-7,28,32,1,yes
+ST32000VE000,Seagate,SkyHawk AI,32,7200,512,SATA,3.5,CMR,Surveillance,yes,high,32TB SkyHawk AI (285MB/s); RPM and acoustics from Seagate SkyHawk AI product manual 210547400,28,32,1,yes
+ST20000VE003,Seagate,SkyHawk AI,20,7200,512,SATA,3.5,CMR,Surveillance,yes,high,SkyHawk AI +Rescue 20TB (285MB/s); RPM and acoustics from Seagate product manual 206541200,28,32,1,yes
+ST20000VE004,Seagate,SkyHawk AI,20,7200,512,SATA,3.5,CMR,Surveillance,yes,high,20TB SkyHawk AI on the 32TB platform (240MB/s; 695 g); RPM and acoustics from Seagate product manual 210547400,28,32,1,yes
+ST16000VE005,Seagate,SkyHawk AI,16,7200,512,SATA,3.5,CMR,Surveillance,yes,high,16TB SkyHawk AI on the 32TB platform (240MB/s; 695 g); RPM and acoustics from Seagate product manual 210547400,28,32,1,yes
+ST28000NM003K,Seagate,Exos M,28,7200,512,SATA,3.5,CMR,Enterprise,yes,high,HAMR (Mozaic) CMR 512e ISE (270MB/s); acoustics from Seagate Exos SATA product manual 210048100E,28,32,1,yes
+ST16000NM002H,Seagate,Exos X24,16,7200,512,SATA,3.5,CMR,Enterprise,yes,high,16TB Exos X24 SATA ISE (285MB/s); acoustics from Seagate Exos X24 SATA product manual,28,32,1,yes
+ST12000NM002H,Seagate,Exos X24,12,7200,512,SATA,3.5,CMR,Enterprise,yes,high,12TB Exos X24 SATA ISE (285MB/s); acoustics from Seagate Exos X24 SATA product manual,28,32,1,yes
+ST20000NM007H,Seagate,Exos X24,20,7200,512,SAS,3.5,CMR,Enterprise,yes,high,SAS variant of ST20000NM002H; acoustics 2.8/3.0 bels idle/operating per Seagate Exos X24 SAS product manual,28,30,1,yes
+ST16000NM007H,Seagate,Exos X24,16,7200,512,SAS,3.5,CMR,Enterprise,yes,high,SAS variant of ST16000NM002H; acoustics 2.8/3.0 bels idle/operating per Seagate Exos X24 SAS product manual,28,30,1,yes
+ST12000NM007H,Seagate,Exos X24,12,7200,512,SAS,3.5,CMR,Enterprise,yes,high,SAS variant of ST12000NM002H; acoustics 2.8/3.0 bels idle/operating per Seagate Exos X24 SAS product manual,28,30,1,yes
+ST4000NM024B,Seagate,Exos 7E10,4,7200,256,SATA,3.5,CMR,Enterprise,yes,high,standard 512e/4Kn SATA model (250MB/s; 620 g air); perpendicular CMR and acoustics per Seagate 7E10 SATA product manual,28,32,0,yes
+ST2000NM017B,Seagate,Exos 7E10,2,7200,256,SATA,3.5,CMR,Enterprise,yes,high,standard 512e/4Kn SATA model (226MB/s; 620 g air); perpendicular CMR and acoustics per Seagate 7E10 SATA product manual,28,32,0,yes
+ST10000NM018B,Seagate,Exos 7E10,10,7200,256,SAS,3.5,CMR,Enterprise,yes,high,standard 512e/4Kn SAS model (263MB/s; 720 g air); acoustics per Seagate 7E10 SAS product manual,28,32,0,yes
+ST6000NM020B,Seagate,Exos 7E10,6,7200,256,SAS,3.5,CMR,Enterprise,yes,high,standard 512e/4Kn SAS model (250MB/s; 650 g air); acoustics per Seagate 7E10 SAS product manual,28,32,0,yes
+ST4000NM025B,Seagate,Exos 7E10,4,7200,256,SAS,3.5,CMR,Enterprise,yes,high,standard 512e/4Kn SAS model (250MB/s; 620 g air); acoustics per Seagate 7E10 SAS product manual,28,32,0,yes
+ST2000NM018B,Seagate,Exos 7E10,2,7200,256,SAS,3.5,CMR,Enterprise,yes,high,standard 512e/4Kn SAS model (226MB/s; 620 g air); acoustics per Seagate 7E10 SAS product manual,28,32,0,yes
+HDWG760EZSTA,Toshiba,N300,6,7200,512,SATA,3.5,CMR,NAS,yes,high,retail N300 6TB (bulk MN10ADA600S; 281MB/s; air 730 g) per Toshiba N300 datasheet 05/2026,34,,0,yes
+HDWG71AEZSTA,Toshiba,N300,10,7200,512,SATA,3.5,CMR,NAS,yes,high,retail N300 10TB (bulk MN10ADA10TS; 281MB/s; air 755 g) per Toshiba N300 datasheet 05/2026,34,,0,yes
+MN11ACA16TS,Toshiba,N300,16,7200,1024,SATA,3.5,CMR,NAS,yes,high,bulk-only N300 16TB (no retail number; 294MB/s; up to 12 bays); helium per Toshiba catalog 10-2026,20,,1,yes
+MN11ACA18TS,Toshiba,N300,18,7200,1024,SATA,3.5,CMR,NAS,yes,high,bulk-only N300 18TB (no retail number; 294MB/s; up to 12 bays); helium per Toshiba catalog 10-2026,20,,1,yes
+MN11ACA20TS,Toshiba,N300,20,7200,1024,SATA,3.5,CMR,NAS,yes,high,bulk-only N300 20TB (no retail number; 294MB/s; up to 12 bays); helium per Toshiba catalog 10-2026,20,,1,yes
+MG10ADA200E,Toshiba,MG10,2,7200,512,SATA,3.5,CMR,Enterprise,yes,high,MG10-D air-filled 512e (670 g); acoustics per Toshiba MG10-D product overview,34,,0,yes
+MG10ADA400E,Toshiba,MG10,4,7200,512,SATA,3.5,CMR,Enterprise,yes,high,MG10-D air-filled 512e (690 g); acoustics per Toshiba MG10-D product overview,34,,0,yes
+MG10ADA600E,Toshiba,MG10,6,7200,512,SATA,3.5,CMR,Enterprise,yes,high,MG10-D air-filled 512e (710 g); acoustics per Toshiba MG10-D product overview,34,,0,yes
+MG10ADA800E,Toshiba,MG10,8,7200,512,SATA,3.5,CMR,Enterprise,yes,high,MG10-D air-filled 512e (730 g); acoustics per Toshiba MG10-D product overview,34,,0,yes
+MG10ADA10TE,Toshiba,MG10,10,7200,512,SATA,3.5,CMR,Enterprise,yes,high,MG10-D air-filled 512e (755 g); acoustics per Toshiba MG10-D product overview,34,,0,yes
+MG10SDA800E,Toshiba,MG10,8,7200,512,SAS,3.5,CMR,Enterprise,yes,high,SAS variant of MG10ADA800E (MG10-D air-filled),34,,0,yes
+MG10SDA10TE,Toshiba,MG10,10,7200,512,SAS,3.5,CMR,Enterprise,yes,high,SAS variant of MG10ADA10TE (MG10-D air-filled),34,,0,yes
+MG09ACA12TE,Toshiba,MG09,12,7200,512,SATA,3.5,CMR,Enterprise,yes,high,FC-MAMR CMR 512e; seek figure is the Active 32 dB in the Toshiba MG09 SATA spec,20,32,1,yes
+MG09ACA14TE,Toshiba,MG09,14,7200,512,SATA,3.5,CMR,Enterprise,yes,high,FC-MAMR CMR 512e; seek figure is the Active 32 dB in the Toshiba MG09 SATA spec,20,32,1,yes
+MG11ACA14TE,Toshiba,MG11,14,7200,1024,SATA,3.5,CMR,Enterprise,yes,high,FC-MAMR CMR 512e; 1 GiB buffer and acoustics per Toshiba MG11 product overview,20,32,1,yes
+MG11ACA18TE,Toshiba,MG11,18,7200,1024,SATA,3.5,CMR,Enterprise,yes,high,FC-MAMR CMR 512e; 1 GiB buffer and acoustics per Toshiba MG11 product overview,20,32,1,yes
+MG11SCA16TE,Toshiba,MG11,16,7200,1024,SAS,3.5,CMR,Enterprise,yes,high,SAS variant of MG11ACA16TE; 1 GiB buffer and acoustics per Toshiba MG11 product overview,20,32,1,yes
+MG11SCA18TE,Toshiba,MG11,18,7200,1024,SAS,3.5,CMR,Enterprise,yes,high,SAS variant of MG11ACA18TE; 1 GiB buffer and acoustics per Toshiba MG11 product overview,20,32,1,yes
+MG11SCA22TE,Toshiba,MG11,22,7200,1024,SAS,3.5,CMR,Enterprise,yes,high,SAS variant of MG11ACA22TE (299MB/s); 1 GiB buffer and acoustics per Toshiba MG11 product overview,20,32,1,yes
+HAT3300-2T,Synology,Plus Series,2,5400,,SATA,3.5,CMR,NAS,yes,medium,Synology Plus Series NAS drive (180MB/s); cache and acoustics not published by Synology; air (no 2TB helium drives),,,0,yes
+HAT3310-8T,Synology,Plus Series,8,7200,512,SATA,3.5,CMR,NAS,yes,high,Synology Plus Series NAS drive (air; 260MB/s); superseded by HAT3320-8T in the 2026 datasheet but still sold new,31,35,0,yes
+HAT5300-4T,Synology,Enterprise Series,4,7200,256,SATA,3.5,CMR,Enterprise,yes,medium,Synology Enterprise Series CMR (243MiB/s); superseded by HAT5320-4T; air inferred from 693 g weight; acoustics not published,,,0,yes
+HAT5300-8T,Synology,Enterprise Series,8,7200,256,SATA,3.5,CMR,Enterprise,yes,medium,Synology Enterprise Series CMR (230MiB/s); superseded by HAT5310-8T and HAT5320-8T; air inferred from 770 g weight; acoustics not published,,,0,yes
+HAT5300-16T,Synology,Enterprise Series,16,7200,512,SATA,3.5,CMR,Enterprise,yes,medium,Synology Enterprise Series CMR (262MiB/s); superseded by HAT5310-16T; helium inferred from 720 g weight (Synology lists 12TB and up as helium-sealed); acoustics not published,,,1,yes
+HAT5310-8T,Synology,Enterprise Series,8,7200,256,SATA,3.5,CMR,Enterprise,yes,medium,Synology Enterprise Series CMR (248MiB/s); superseded by HAT5320-8T; air inferred from 693 g weight; acoustics not published,,,0,yes

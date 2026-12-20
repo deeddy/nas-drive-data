@@ -8,7 +8,7 @@ Monthly median price-per-terabyte, split into the two tiers people choose betwee
 
 ![Median dollars per TB, consumer NAS vs enterprise](nas-price-trend.png)
 
-Median price-per-TB sat flat around \$20/TB through 2024 and most of 2025, then roughly doubled to the mid-\$40s/TB from late 2025, and has held there since. Both tiers moved together: among new drives, enterprise is not the price-per-TB bargain it's assumed to be, and both got hit about equally. The usual driver is the AI datacenter buildout pulling high-capacity nearline supply. Because the tiers track each other, there's no reliable price-per-TB win from picking enterprise over consumer among new drives; the one genuine discount is the recertified/refurbished enterprise market, which isn't included here.
+Median price-per-TB sat flat around \$20/TB through 2024 and most of 2025, then roughly doubled to the mid-\$40s/TB from late 2025, and has held there since. Both tiers moved together: among new drives, enterprise is not the price-per-TB bargain it's assumed to be, and both got hit about equally. The usual explanation is datacenter demand for high-capacity drives. Because the tiers track each other, there's no reliable price-per-TB win from picking enterprise over consumer among new drives; the one real discount is the recertified/refurbished enterprise market, which isn't included here.
 
 **Method.** For each month, take each drive's average price-per-TB across its logged days, then the median of those per-drive values across drives (so a model with more logged days doesn't skew the month). 8TB and up because small drives carry a much higher price-per-TB, and which small SKUs happen to be in stock would swing an all-capacity median for reasons unrelated to prices actually moving.
 
@@ -26,7 +26,7 @@ How often each current drive actually dips *on sale*, and how deep.
 
 NAS drives (WD Red / IronWolf class, including the Pro lines) go on sale several times more often than enterprise/datacenter drives - roughly one day in ten vs one in forty - though the cut is about the same size when it happens (~10% typical, ~30% at the deepest). Seagate IronWolf Pro goes on sale most often; Exos and Ultrastar barely move. It's a difference in frequency, not depth.
 
-**Method.** For each day we compare a drive's best price to a centred rolling median of its own recent price, so a genuine dip counts but the long price climb is not mistaken for a discount, then count the days sitting 5%+ below that baseline. A "sale event" is a run of such days.
+**Method.** For each day we compare a drive's best price to a centred rolling median of its own recent price, so a real dip counts but the long price climb is not mistaken for a discount, then count the days sitting 5%+ below that baseline. A "sale event" is a run of such days.
 
 **Files:**
 
